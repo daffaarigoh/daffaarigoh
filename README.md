@@ -14,7 +14,7 @@ I build LLM apps, AI agents, and MCP integrations, plus the web apps and databas
 - **Now:** AI Engineer Intern at PT Bali Towerindo Sentra Tbk
 - **Education:** Informatics Engineering, Universitas Sriwijaya, GPA 3.94/4.00
 - **Open to:** AI engineering and full stack roles
-- **Email:** daffaarigo02@gmail.com
+- **Email:** `daffaarigo02@gmail.com`
 
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
 
