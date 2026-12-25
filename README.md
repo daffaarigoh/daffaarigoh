@@ -8,12 +8,13 @@ I build LLM apps, AI agents, and MCP integrations, plus the web apps and databas
 <p align="center">
 <a href="https://daffaarigoh.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="42"></a>&nbsp;
 <a href="https://www.linkedin.com/in/muhammaddaffaarigoh"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
-<a href="mailto:daffaarigo02@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="42"></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=daffaarigo02@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="42"></a>
 </p>
 
 - **Now:** AI Engineer Intern at PT Bali Towerindo Sentra Tbk
 - **Education:** Informatics Engineering, Universitas Sriwijaya, GPA 3.94/4.00
 - **Open to:** AI engineering and full stack roles
+- **Email:** daffaarigo02@gmail.com
 
 <p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
 
