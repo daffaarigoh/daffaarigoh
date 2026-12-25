@@ -1,70 +1,85 @@
-<div align="center">
+<p align="center"><img src="./assets/hero.svg" alt="Pixel art morning city: Daffa codes at a rooftop desk while a robot delivers a parcel" width="100%"></p>
 
-# Muhammad Daffa Arigoh
+<h1 align="center">Muhammad Daffa Arigoh</h1>
 
-**AI Engineer · Retrieval systems · Agentic workflows**
+<p align="center"><b>AI Engineer · Full Stack Developer · Data</b><br>
+I build LLM apps, AI agents, and MCP integrations, plus the web apps and databases around them.</p>
 
-I build AI applications where retrieval, reasoning, and software engineering meet.
+<p align="center">
+<a href="https://daffaarigoh.vercel.app"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="42"></a>&nbsp;
+<a href="https://www.linkedin.com/in/muhammaddaffaarigoh"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
+<a href="mailto:daffaarigo02@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="42"></a>
+</p>
 
-<img src="./assets/pixel-ai-workbench.gif" alt="A light pixel-art workbench with an AI engineer robot between a coding monitor and an evaluation dashboard; data pixels move across the scene." width="100%">
+- **Now:** AI Engineer Intern at PT Bali Towerindo Sentra Tbk
+- **Education:** Informatics Engineering, Universitas Sriwijaya, GPA 3.94/4.00
+- **Open to:** AI engineering and full stack roles
 
-*Models are components. Reliable systems are engineered.*
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
 
-</div>
+## Featured projects
 
-<p align="center"><img src="./assets/pixel-divider.png" alt="" width="100%"></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<p><a href="https://github.com/daffaarigoh/BaliTowerOps"><img src="./assets/card-balitowerops.svg" alt="BaliTowerOps" width="100%"></a></p>
+<p><b>A multi-agent operations platform.</b> It turns stock signals into purchase orders, with a person approving the important steps.</p>
+<p><sub>LangGraph · FastAPI · DuckDB · Typst</sub></p>
+</td>
+<td width="50%" valign="top">
+<p><a href="https://github.com/daffaarigoh/handrail"><img src="./assets/card-handrail.svg" alt="Handrail" width="100%"></a></p>
+<p><b>A Telegram support agent with firm limits.</b> Code and the database enforce the refund rules, not the prompt.</p>
+<p><sub>LangGraph · RAG · n8n · PostgreSQL</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><a href="https://github.com/daffaarigoh/production-rag-engine"><img src="./assets/card-rag-engine.svg" alt="Production RAG Engine" width="100%"></a></p>
+<p><b>Ask your documents, get cited answers.</b> Vector and keyword search are combined, then reranked.</p>
+<p><sub>React · FastAPI · ChromaDB · Docker</sub></p>
+</td>
+<td width="50%" valign="top">
+<p><a href="https://github.com/daffaarigoh/nalar"><img src="./assets/card-nalar.svg" alt="Nalar" width="100%"></a></p>
+<p><b>Document checks and ticket routing.</b> It got both the team and request type right on 145 of 160 synthetic tickets.</p>
+<p><sub>Python · FastAPI · OCR · Nemotron</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><a href="https://github.com/daffaarigoh/court-booking"><img src="./assets/card-court-booking.svg" alt="Court Booking" width="100%"></a></p>
+<p><b>Court rental that never sells an hour twice.</b> With 50 simultaneous requests for one hour, exactly one succeeds.</p>
+<p><sub>Next.js · NestJS · PostgreSQL · Redis</sub></p>
+</td>
+<td width="50%" valign="top">
+<p><a href="https://github.com/daffaarigoh/polyp-segmentation"><img src="./assets/card-polyp-segmentation.svg" alt="Polyp Segmentation" width="100%"></a></p>
+<p><b>My undergraduate thesis.</b> YOLO11 outlines polyps in colonoscopy images, with a Dice score of 0.90.</p>
+<p><sub>YOLO11 · Python · OpenCV · Streamlit</sub></p>
+</td>
+</tr>
+</table>
 
-<h2><img src="./assets/pixel-spark.png" alt="" width="22" height="22"> What I work on</h2>
+**More to explore:** [Koperasi Ledger](https://github.com/daffaarigoh/koperasi-ledger) (Java, Spring Boot) · [Warung POS](https://github.com/daffaarigoh/warung-pos) (Laravel, React) · [Live Queue](https://github.com/daffaarigoh/live-queue) (Vue, FastAPI) · [Air D Pollution](https://github.com/daffaarigoh/air-d-pollution) (ESP32, TensorFlow) · [Twenty-Four Arena](https://github.com/daffaarigoh/twenty-four-arena) (JavaScript game)
 
-I’m interested in the parts of AI engineering that make an LLM application dependable beyond a demo:
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
 
-- **Retrieval:** hybrid search, reranking, source attribution, and context quality.
-- **Agentic systems:** tool-using workflows with explicit boundaries and human approval.
-- **Evaluation:** test cases and retrieval metrics that make changes measurable.
+## Inventory
 
-<p align="center"><img src="./assets/pixel-divider.png" alt="" width="100%"></p>
+<p align="center"><img src="./assets/inventory.svg" alt="Tools: Python, LangGraph, MCP, RAG, n8n, FastAPI, PostgreSQL, Docker, Redis, Git, React, Next.js, PyTorch, Pandas, and YOLO" width="100%"></p>
 
-<h2><img src="./assets/pixel-project.png" alt="" width="22" height="22"> Selected work</h2>
+## Quest log
 
-### [Production RAG Engine](https://github.com/daffaarigoh/production-rag-engine)
+<p align="center"><img src="./assets/quest.svg" alt="Career map from Samsung Innovation Campus to Bali Towerindo" width="100%"></p>
 
-A document question-answering system that combines dense retrieval with BM25, fuses rankings, reranks candidates, and returns answers grounded in cited source passages. Includes an evaluation path with RAGAS.
+| When | Quest | What I did |
+|---|---|---|
+| Aug 2026 – now | **AI Engineer Intern**, PT Bali Towerindo Sentra Tbk | Built BaliTowerOps (16 workflows) and Simpul, an MCP assistant for 33 workflows across 3 enterprise apps |
+| Oct – Dec 2024 | **Machine Learning Intern**, Algo Network | Built PRD Maker, an LLM app that drafts product requirements documents |
+| Sep – Dec 2024 | **Machine Learning Cohort**, Bangkit by Google, GoTo, and Traveloka | One of 4,636 selected from 45,000+ registrants. Capstone in the Best 22 of 50 company-based projects |
+| Jun – Jul 2024 | **Data Science Intern**, PT Garam | Forecast monthly salt production and sales, and built Looker Studio dashboards |
+| Feb – Sep 2024 | **AIoT Engineer**, Samsung Innovation Campus | Built Air D Pollution, a room air monitor with ESP32 sensors and mask detection |
 
-**ChromaDB · FastEmbed · BM25 · FlashRank · FastAPI**
+## Contribution snake
 
-### [AutoRestock-Agent](https://github.com/daffaarigoh/AutoRestock-Agent)
+<p align="center"><img src="https://raw.githubusercontent.com/daffaarigoh/daffaarigoh/output/snake.svg" alt="A pixel snake eating my GitHub contributions" width="100%"></p>
 
-An enterprise workflow automation platform that connects LLM-driven agents to structured operations, with role-aware access and human approval steps.
-
-**FastAPI · LangGraph · DuckDB · Typst · Server-Sent Events**
-
-<p align="center"><img src="./assets/pixel-divider.png" alt="" width="100%"></p>
-
-<h2><img src="./assets/pixel-tools.png" alt="" width="22" height="22"> Tools I use</h2>
-
-| Area | Tools |
-|---|---|
-| LLM applications | LangChain, LangGraph, tool calling, prompt guardrails |
-| Retrieval | ChromaDB, FastEmbed, BM25, RRF, FlashRank, Qdrant |
-| Evaluation | RAGAS, pytest |
-| Backend | Python, FastAPI, Pydantic, Uvicorn |
-| Storage and delivery | DuckDB, Docker, GitHub Actions |
-| Model access | OpenAI, Gemini |
-
-<p align="center"><img src="./assets/pixel-divider.png" alt="" width="100%"></p>
-
-<h2><img src="./assets/pixel-network.png" alt="" width="22" height="22"> How I think about AI systems</h2>
-
-- A useful answer should show where its evidence came from.
-- An agent should have a clear tool boundary and a safe handoff when judgment belongs to a person.
-
-<p align="center"><img src="./assets/pixel-divider.png" alt="" width="100%"></p>
-
-<h2><img src="./assets/pixel-contact.png" alt="" width="22" height="22"> Connect</h2>
-
-- **Email:** [daffaarigo02@gmail.com](mailto:daffaarigo02@gmail.com)
-- **GitHub:** [@daffaarigoh](https://github.com/daffaarigoh)
-
-<p align="center"><img src="./assets/pixel-divider.png" alt="" width="100%"></p>
-
-<p align="center"><sub>Built around a simple idea: make the reasoning path easier to inspect.</sub></p>
+<p align="center"><sub>Every pixel here is drawn by <a href="./scripts">Python scripts in this repository</a>. The snake updates daily.</sub></p>
